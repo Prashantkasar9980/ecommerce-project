@@ -1,0 +1,60 @@
+# ===============================
+# Java / Spring Boot
+# ===============================
+target/
+*.log
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+
+# Keep target in src if needed
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# ===============================
+# IDE Files
+# ===============================
+# STS
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# IntelliJ
+.idea/
+*.iws
+*.iml
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+# VS Code
+.vscode/
+
+# ===============================
+# Node / Frontend
+# ===============================
+node_modules/
+
+# ===============================
+# Environment & Secrets (IMPORTANT)
+# ===============================
+.env
+application.properties
+*.env
+
+# ===============================
+# OS Files
+# ===============================
+.DS_Store
+Thumbs.db
